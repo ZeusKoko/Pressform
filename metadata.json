@@ -1,0 +1,6 @@
+{
+  "name": "Pressform",
+  "description": "Versatile design mockup studio for business cards, posters, bags, packaging, apparel, and digital layouts with front-and-back imports and studio customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
